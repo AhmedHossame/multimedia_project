@@ -1,2 +1,2 @@
-# multimedia_project
+# multimedia_task
 GUI
